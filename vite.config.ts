@@ -3,7 +3,9 @@ import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
 
 export default defineConfig({
-  base: process.env.VITE_BASE_PATH || "/",
+  // GitHub Pages serves this project from /SENSEX/.
+  // Set VITE_BASE_PATH=/ when deploying to a root-domain host such as Vercel.
+  base: process.env.VITE_BASE_PATH || "/SENSEX/",
   plugins: [
     react(),
     VitePWA({
